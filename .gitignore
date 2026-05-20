@@ -1,0 +1,23 @@
+# Virtual environment
+.vuln_finding_venv/
+venv/
+.venv/
+
+# Generated output
+*.csv
+
+# Debug / inspect output
+inspect_out.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+.env.*
+
+# macOS
+.DS_Store
